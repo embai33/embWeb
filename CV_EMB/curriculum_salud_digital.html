@@ -302,46 +302,48 @@
     .btn-pdf:hover { background: rgba(255,255,255,0.42); }
     .print-date { display: none; }
 
-    /* ── Print styles ── */
+    /* ── Print styles (estilo EMB de las presentaciones: terracota y crema, Calibri) ── */
     @media print {
-      @page { size: A4; margin: 2cm 2.5cm; }
+      @page {
+        size: A4; margin: 2.6cm 2cm 2.4cm;
+        @top-right { content: url("data:image/png;base64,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"); vertical-align: bottom; padding-bottom: 0.45cm; }
+        @bottom-left { content: "CV Salud Digital · Emilio Monte Boquet"; width: 15.5cm; border-top: 0.5pt solid #d9d6d3; vertical-align: top; padding-top: 0.25cm; font: 8pt Calibri, Carlito, "Segoe UI", sans-serif; color: #8a8786; }
+        @bottom-right { content: counter(page); border-top: 0.5pt solid #d9d6d3; vertical-align: top; padding-top: 0.25cm; font: 700 8pt Calibri, Carlito, "Segoe UI", sans-serif; color: #915033; }
+      }
+      * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
 
       header, .toc, .btn-top, .modal-overlay,
-      .cv-section-chevron { display: none !important; }
+      .cv-section-chevron, .cv-chevron, .cv-section-emoji { display: none !important; }
 
-      body { font-family: Calibri, Candara, "Segoe UI", sans-serif; font-size: 10pt; color: #000; background: #fff; }
-      .container { max-width: 100%; padding: 0; }
+      body { font-family: Calibri, Carlito, "Segoe UI", -apple-system, sans-serif; font-size: 10pt; line-height: 1.55; color: #4a4847; background: #fff; }
+      .container { max-width: 100%; padding: 0; counter-reset: sec; }
 
       /* Reset global de negrita — solo títulos la recuperan con !important */
       strong, b { font-weight: normal; }
 
-      /* ── Portada (profile card) ── */
+      /* ── Portada ── */
       .profile-card {
-        background: none !important;
-        border: none !important;
-        box-shadow: none !important;
-        padding: 2.5rem 0 2rem !important;
-        text-align: center;
-        break-after: page;
+        background: none !important; border: none !important; box-shadow: none !important;
+        padding: 1.2cm 0 0 !important; text-align: left; break-after: page;
       }
-      .profile-name { font-size: 15pt; font-weight: bold !important; text-transform: uppercase; letter-spacing: 0.07em; margin-bottom: 1rem; }
-      .profile-detail { font-size: 10pt; margin: 0.35rem 0; }
-      .profile-links { display: flex !important; justify-content: center; flex-wrap: wrap; gap: 0.5rem; margin-top: 1rem; }
-      .link-chip {
-        background: none !important;
-        border: none !important;
-        color: #333 !important;
-        font-size: 8.5pt;
-        padding: 0;
+      .profile-card::before {
+        content: "CURRICULUM VITAE - SALUD DIGITAL"; display: inline-block;
+        background: #f6e3d8; color: #915033; font-size: 7.5pt; font-weight: 700; letter-spacing: 0.22em;
+        padding: 0.18rem 0.7rem; margin-bottom: 1.1rem;
       }
+      .profile-name { color: #111 !important; font-size: 28pt; font-weight: 700 !important; letter-spacing: 0; line-height: 1.15; margin-bottom: 0.5rem; text-transform: none; }
+      .profile-detail {
+        font-size: 11pt; color: #4a4847; margin: 0; padding: 0.3rem 1rem; line-height: 1.5;
+        background: #f7f5f2; border-left: 2pt solid #915033;
+      }
+      .profile-detail:first-of-type { padding-top: 0.9rem; }
+      .profile-detail:nth-last-of-type(1) { padding-bottom: 0.9rem; }
+      .profile-detail strong { font-weight: 700 !important; color: #111; }
+      .profile-links { display: flex !important; flex-wrap: wrap; gap: 0.4rem 1.2rem; margin-top: 1.2rem; }
+      .link-chip { background: none !important; border: none !important; border-radius: 0; padding: 0; color: #915033 !important; font-size: 9.5pt; font-weight: 700; }
       .print-date {
-        display: block !important;
-        font-size: 9pt;
-        color: #555;
-        margin-top: 1.8rem;
-        padding-top: 0.7rem;
-        border-top: 0.5pt solid #bbb;
-        text-align: center;
+        display: block !important; font-size: 9pt; font-style: italic; color: #8a8786;
+        margin-top: 1.6rem; padding-top: 0.6rem; border-top: 0.75pt solid #e8bba2; text-align: left;
       }
 
       /* ── Expandir secciones colapsadas ── */
@@ -349,53 +351,57 @@
       .cv-sub-open-body { display: block !important; }
       details.cv-sub .cv-sub-body { display: block !important; }
 
-      /* ── Secciones principales ── */
-      .cv-section { border: none !important; box-shadow: none !important; border-radius: 0 !important; margin-bottom: 1rem; }
+      /* ── Secciones principales: banda crema-melocotón con número en bloque terracota ── */
+      .cv-section { border: none !important; box-shadow: none !important; border-radius: 0 !important; overflow: visible !important; margin-bottom: 1.2rem; }
       .cv-section-hdr {
-        background: none !important;
-        color: #000 !important;
-        padding: 0.2rem 0 !important;
-        border-bottom: 1.5pt solid #000 !important;
-        border-radius: 0 !important;
+        background: #f6e3d8 !important; color: #111 !important; border-radius: 0 !important;
+        padding: 0 !important; gap: 0; align-items: stretch; break-after: avoid;
       }
-      .cv-section-emoji { display: none; }
-      .cv-section-title { font-size: 13pt; font-weight: bold !important; text-transform: uppercase; letter-spacing: 0.03em; }
-      .cv-section-body { padding: 0.5rem 0 0 !important; }
+      .cv-section-hdr::before {
+        counter-increment: sec; content: counter(sec, decimal-leading-zero);
+        background: #915033; color: #fff; font-size: 14pt; font-weight: 700;
+        min-width: 1.6cm; padding: 0.55rem 0; display: flex; align-items: center; justify-content: center;
+      }
+      .cv-section-title { font-size: 14pt; font-weight: 700 !important; color: #111; padding: 0.55rem 1rem; text-transform: none; letter-spacing: 0; }
+      .cv-section-body { padding: 0.7rem 0 0 !important; }
 
-      /* ── Subsecciones details ── */
-      details.cv-sub { margin: 0.55rem 0; border: none !important; border-radius: 0 !important; overflow: visible !important; }
+      /* ── Subsecciones: título en negrita con filete terracota claro ── */
+      details.cv-sub { margin: 0.9rem 0; border: none !important; border-radius: 0 !important; overflow: visible !important; }
       details.cv-sub > summary {
-        list-style: none;
-        font-size: 11pt;
-        font-weight: bold !important;
-        color: #000 !important;
-        background: none !important;
-        border-bottom: 0.5pt solid #888 !important;
-        padding: 0.1rem 0 !important;
-        border-radius: 0 !important;
+        list-style: none; display: flex; align-items: baseline; gap: 0.5rem;
+        font-size: 12pt; font-weight: 700 !important; color: #111 !important;
+        background: none !important; border: none !important; border-bottom: 0.75pt solid #e8bba2 !important;
+        padding: 0.1rem 0 0.2rem !important; border-radius: 0 !important; break-after: avoid;
       }
       details.cv-sub > summary::-webkit-details-marker { display: none; }
       details.cv-sub > summary::marker { display: none; }
-      .cv-sub-body { padding: 0.25rem 0 !important; }
+      .cv-count { background: none !important; color: #b36a43 !important; font-size: 9.5pt; font-weight: 700; padding: 0; border-radius: 0; }
+      .cv-sub-body { padding: 0.45rem 0 0.1rem !important; }
 
-      /* ── Subsecciones abiertas ── */
-      .cv-sub-open { margin: 0.55rem 0; border: none !important; border-radius: 0 !important; overflow: visible !important; }
+      /* ── Subsecciones abiertas (grupos): caja crema con rótulo en versalitas espaciadas ── */
+      .cv-sub-open { margin: 0.9rem 0; border: none !important; border-radius: 0 !important; overflow: visible !important; }
       .cv-sub-open-hdr {
-        font-size: 11pt;
-        font-weight: bold !important;
-        color: #000 !important;
-        background: none !important;
-        border-bottom: 0.5pt solid #888 !important;
-        padding: 0.1rem 0 !important;
-        border-radius: 0 !important;
+        background: #f7f5f2 !important; border-left: 2pt solid #915033 !important; border-radius: 0 !important;
+        color: #915033 !important; font-size: 9pt; font-weight: 700 !important; letter-spacing: 0.18em; text-transform: uppercase;
+        padding: 0.4rem 0.9rem !important; break-after: avoid;
       }
-      .cv-sub-open-body { padding: 0.25rem 0 !important; }
+      .cv-sub-open-body { padding: 0.3rem 0 !important; }
+
+      /* ── Cuadro resumen ── */
+      .stats-grid { grid-template-columns: repeat(3, 1fr); gap: 0.5rem; }
+      .stat-card { break-inside: avoid; background: #f7f5f2 !important; border: none !important; border-radius: 0 !important; border-left: 2pt solid #b36a43 !important; padding: 0.4rem 0.7rem; text-align: left; }
+      .stat-number { color: #915033 !important; font-size: 16pt; }
+      .stat-label { color: #8a8786 !important; font-size: 8pt; font-style: italic; }
 
       /* ── Listas y párrafos ── */
-      .cv-list { font-size: 10pt; line-height: 1.55; }
-      ol.cv-list { padding-left: 3rem; }
-      .cv-p { font-size: 10pt; line-height: 1.55; }
-      .cv-list li { margin-bottom: 0.3rem; }
+      .cv-list { font-size: 10pt; line-height: 1.55; color: #4a4847; }
+      ol.cv-list { padding-left: 2.2rem; }
+      .cv-list li { margin-bottom: 0.32rem; break-inside: avoid; }
+      ul.cv-list li::marker { color: #b36a43; }
+      ol.cv-list li::marker { color: #915033; font-weight: 700; font-size: 9pt; }
+      .cv-p { font-size: 10pt; line-height: 1.55; color: #8a8786; }
+      .cv-sub { color: #915033; }
+      em { color: #4a4847; }
 
       /* ── Saltos de página entre secciones ── */
       #actividad_profesional,
@@ -403,7 +409,7 @@
       #premios_y_reconocimientos { break-before: page; }
 
       /* ── Links ── */
-      a { color: #000 !important; text-decoration: none; }
+      a { color: #915033 !important; text-decoration: none; }
     }
 
   </style>
@@ -498,10 +504,10 @@
     <span class="cv-section-chevron">▼</span>
   </div>
   <div class="cv-section-body">
-    <div class="stats-grid"><div class="stat-card"><div class="stat-number">111</div><div class="stat-label">Ponencias y conferencias</div></div><div class="stat-card"><div class="stat-number">14</div><div class="stat-label">Docencia másters/cursos</div></div><div class="stat-card"><div class="stat-number">26</div><div class="stat-label">Talleres prácticos de IA en salud</div></div><div class="stat-card"><div class="stat-number">17</div><div class="stat-label">Publicaciones</div></div><div class="stat-card"><div class="stat-number">21</div><div class="stat-label">Comunicaciones</div></div><div class="stat-card"><div class="stat-number">4</div><div class="stat-label">Libros</div></div><div class="stat-card"><div class="stat-number">4</div><div class="stat-label">Capítulos de libros</div></div><div class="stat-card"><div class="stat-number">4</div><div class="stat-label">Estudios de investigación</div></div><div class="stat-card"><div class="stat-number">1</div><div class="stat-label">Cursos dirigidos</div></div><div class="stat-card"><div class="stat-number">5</div><div class="stat-label">Otros méritos</div></div></div>
+    <div class="stats-grid"><div class="stat-card"><div class="stat-number">112</div><div class="stat-label">Ponencias y conferencias</div></div><div class="stat-card"><div class="stat-number">14</div><div class="stat-label">Docencia másters/cursos</div></div><div class="stat-card"><div class="stat-number">26</div><div class="stat-label">Talleres prácticos de IA en salud</div></div><div class="stat-card"><div class="stat-number">17</div><div class="stat-label">Publicaciones</div></div><div class="stat-card"><div class="stat-number">21</div><div class="stat-label">Comunicaciones</div></div><div class="stat-card"><div class="stat-number">4</div><div class="stat-label">Libros</div></div><div class="stat-card"><div class="stat-number">4</div><div class="stat-label">Capítulos de libros</div></div><div class="stat-card"><div class="stat-number">4</div><div class="stat-label">Estudios de investigación</div></div><div class="stat-card"><div class="stat-number">1</div><div class="stat-label">Cursos dirigidos</div></div><div class="stat-card"><div class="stat-number">5</div><div class="stat-label">Otros méritos</div></div></div>
 <details class="cv-sub" id="ponencias_mesas_redondas_conferencias_dig">
   <summary>
-    Ponencias, mesas redondas, conferencias… <span class="cv-count">(111)</span>
+    Ponencias, mesas redondas, conferencias… <span class="cv-count">(112)</span>
     <span class="cv-chevron">▼</span>
   </summary>
   <div class="cv-sub-body"><ol class="cv-list cv-list-0">
@@ -616,6 +622,7 @@
 <li>Taller “<strong>Cómo podemos ser más eficientes: automatizar procesos con inteligencia artificial</strong>”. En: Reunión de zona SEFH Asturias, Cantabria y Castilla y León. León, 7 de noviembre de 2026</li>
 <li>Sesión estratégica integrada: “<strong>Visión de la IA en Farmacia Hospitalaria</strong>”. En: I Jornadas Andaluzas de Inteligencia Artificial aplicada a la Farmacia Hospitalaria. Sevilla, 12 de noviembre de 2026</li>
 <li>Taller práctico único: “<strong>Creación de soluciones con Claude/Codex</strong>” (Emilio Monte y Juan Mora). En: I Jornadas Andaluzas de Inteligencia Artificial aplicada a la Farmacia Hospitalaria. Sevilla, 12 de noviembre de 2026</li>
+<li>Sesión plenaria: “<strong>Smart Pharmacy</strong>”. En: XIX Congresso Nacional de la Associaçao Portuguesa de Farmacéuticos Hospitalares (APFH). Lisboa, 19 de noviembre de 2026</li>
 </ol></div>
 </details>
 <details class="cv-sub" id="actividad_docente_dig">
