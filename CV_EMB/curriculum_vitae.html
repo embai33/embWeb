@@ -289,6 +289,7 @@
     /* ── PDF button ── */
     .btn-pdf {
       flex-shrink: 0;
+      text-decoration: none;
       background: rgba(255,255,255,0.28);
       border: 1.5px solid rgba(255,255,255,0.6);
       color: white;
@@ -422,7 +423,7 @@
     <span class="subtitle">Emilio Monte Boquet</span>
     <div class="header-updated" id="last-updated"></div>
   </div>
-  <button class="btn-pdf" onclick="printCV()">⬇ PDF</button>
+  <a class="btn-pdf" href="CV_Emilio_Monte_Boquet.pdf" target="_blank" rel="noopener">⬇ PDF</a>
   <a href="curriculum_salud_digital.html" class="btn-info">💻 Salud Digital</a>
   <a href="../index.html" class="btn-home">⌂ Inicio</a>
   <button class="btn-info" onclick="toggleModal(true)">ℹ Acerca de</button>
@@ -2054,22 +2055,6 @@ function scrollToSec(id) {
   if (!el) return;
   el.classList.remove('collapsed');
   setTimeout(() => el.scrollIntoView({behavior: 'smooth', block: 'start'}), 50);
-}
-
-/* ── Generar PDF ── */
-function printCV() {
-  document.querySelectorAll('.cv-section').forEach(s => s.classList.remove('collapsed'));
-  document.querySelectorAll('details.cv-sub').forEach(d => d.setAttribute('open', ''));
-  document.querySelectorAll('.cv-sub-open-body').forEach(b => b.style.removeProperty('display'));
-
-  setTimeout(() => {
-    window.print();
-    window.addEventListener('afterprint', function restore() {
-      document.querySelectorAll('.cv-section').forEach(s => s.classList.add('collapsed'));
-      document.querySelectorAll('details.cv-sub').forEach(d => d.removeAttribute('open'));
-      document.querySelectorAll('.cv-sub-open-body').forEach(b => b.style.display = 'none');
-    }, { once: true });
-  }, 150);
 }
 </script>
 </body>
