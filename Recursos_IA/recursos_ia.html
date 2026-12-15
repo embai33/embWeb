@@ -19,7 +19,6 @@
       --texto:      #2c3e50;
       --texto-sec:  #5d6d7e;
       --verde:      #27ae60;
-      --morado:     #7d3c98;
       --radius:     8px;
     }
 
@@ -220,7 +219,6 @@
     .card:hover .card-arrow { color: var(--azul-claro); }
 
     /* Accent colors per section */
-    .acc-gpts   .card { border-left-color: var(--morado); }
     .acc-proyec .card { border-left-color: var(--verde); }
     .acc-evid   .card { border-left-color: #16a085; }
     .acc-img    .card { border-left-color: #e67e22; }
@@ -352,7 +350,7 @@
 <div class="modal-overlay hidden" id="modal" onclick="if(event.target===this) toggleModal(false)">
   <div class="modal-box">
     <h2>🧠 Acerca de esta aplicación</h2>
-    <p>Directorio personal de herramientas y proyectos de Inteligencia Artificial, organizado por categorías: modelos de lenguaje, GPTs personalizados, proyectos propios, imágenes, vídeo, investigación científica, escritura, datos y más.</p>
+    <p>Directorio personal de herramientas y proyectos de Inteligencia Artificial, organizado por categorías: modelos de lenguaje, proyectos propios, imágenes, vídeo, investigación científica, escritura, datos y más.</p>
     <p>Haz clic en cualquier tarjeta para abrir el recurso en una nueva pestaña. Usa la barra de búsqueda o las pestañas para filtrar.</p>
     <div class="disclaimer">Los recursos se incluyen con carácter exclusivamente informativo. Su inclusión no implica recomendación ni endorsement de sus servicios.</div>
     <div class="modal-footer">
@@ -378,32 +376,6 @@ const DATA = [
       { name: 'Manus',              url: 'https://manus.im/app' },
       { name: 'Genspark Super Agent', url: 'https://www.genspark.ai/' },
       { name: 'Napkin AI',          url: 'https://www.napkin.ai/' },
-      { name: 'ChatGPT — Data Analyst', url: 'https://chatgpt.com/g/g-HMNcP6w7d-data-analyst' },
-    ]
-  },
-  {
-    id: 'gpts', title: 'Mis GPTs', emoji: '⚙️', accent: 'acc-gpts',
-    resources: [
-      { name: 'Tu Onco Farma',                                   url: 'https://chatgpt.com/g/g-D6XCXqFCM-tu-onco-farma' },
-      { name: 'Criterios STOPP-START',                           url: 'https://chatgpt.com/g/g-67c89b3a91608191bc1a8acc32fb36ee-criterios-stopp-start' },
-      { name: 'Lectura crítica — Ensayos Clínicos Aleatorizados', url: 'https://chatgpt.com/g/g-6851427dba0c8191befc20676345413a-lectura-critica-ensayos-clinicos-aleatorizados' },
-      { name: 'Lectura crítica — Estudios de Cohortes',          url: 'https://chatgpt.com/g/g-68505014977c81918c3cdca6010bc81f-lectura-critica-de-estudios-de-cohortes' },
-      { name: 'Lectura crítica — Casos y Controles',             url: 'https://chatgpt.com/g/g-68504ce8bcf88191bef5db11e5c913a0-lectura-critica-de-estudios-casos-y-controles' },
-      { name: 'Lectura crítica — Estudios Cualitativos',         url: 'https://chatgpt.com/g/g-685054a4d7b0819198c48d810db6cc77-lectura-critica-de-estudios-cualitativos' },
-      { name: 'Lectura crítica (CASPe) — Revisiones',            url: 'https://chatgpt.com/g/g-684f0c0c54ac8191b2282945293cfd92-lectura-critica-caspe-de-revisiones' },
-      { name: 'Lectura crítica — Evaluaciones Económicas',       url: 'https://chatgpt.com/g/g-685051ae71d88191a5bc618b51589758-lectura-critica-de-evaluaciones-economicas' },
-      { name: 'Simulador consulta AF',                           url: 'https://chatgpt.com/g/g-67b61c83a1ac8191b8d7a4450f4e216f-simulador-consulta-af' },
-      { name: 'Fichas técnicas de medicamentos para pacientes',   url: 'https://chatgpt.com/g/g-67cca269c0148191a4e96359b76af9e4-fichas-tecnicas-de-medicamentos-para-pacientes' },
-      { name: 'Asistente BD',                                    url: 'https://chatgpt.com/g/g-68c40139d06081919e39aa9d62436e9b-asistente-bd' },
-      { name: 'Indicadores NP',                                  url: 'https://chatgpt.com/g/g-68cbe90d8d688191a598ef2aad05065e-indicadores-np' },
-      { name: 'Indicadores UFPE',                                url: 'https://chatgpt.com/g/g-ioSRFSmDd-indicadores-ufpe' },
-      { name: 'Auditor GENESIS-MADRE',                           url: 'https://chatgpt.com/g/g-69ee4a03d4b881918512e28388924269-auditor-genesis-madre' },
-      { name: 'PromptCritic+',                                   url: 'https://chatgpt.com/g/g-697749c7b9d081919a53eb0bb22faaed-promptcritic' },
-      { name: 'AMA 11 Reference Linter',                         url: 'https://chatgpt.com/g/g-699eedaaa9748191a01e7e0dc40d96e4-ama-11-reference-linter' },
-      { name: 'eDruidAI',                                        url: 'https://chatgpt.com/g/g-WhNowHIkq-edruidai' },
-      { name: 'Normalización de nombres de medicamentos',        url: 'https://chatgpt.com/g/g-691a3654e8708191b004fc141ac58bee-normalizacion-de-nombres-de-medicamentos' },
-      { name: 'Constructor de Queries PubMed (ES)',              url: 'https://chatgpt.com/g/g-692ecf544d6c819186a3df0b4c022728-constructor-de-queries-pubmed-es' },
-      { name: 'Auditor Normas Farmacia Hospitalaria',            url: 'https://chatgpt.com/g/g-699f3cf883608191ba382220fccf7081-auditor-normas-farmacia-hospitalaria' },
     ]
   },
   {
@@ -525,8 +497,6 @@ const DATA = [
   {
     id: 'recursos', title: 'Recursos varios', emoji: '🔧',
     resources: [
-      { name: 'ChatGPT – CHART Assistant',          url: 'https://chatgpt.com/g/g-68e67997a9f081918de74941886ffd67-chart-assistant' },
-      { name: 'GPT – Formateador de referencias',   url: 'https://chatgpt.com/g/g-6885f82a3d08819199473e7a631684ee-this-gpt-formats-bibliographic-references' },
       { name: 'Stanford Agentic Reviewer',          url: 'https://paperreview.ai/' },
       { name: 'OpenEvidence',                       url: 'https://www.openevidence.com/' },
       { name: 'Guías AESIA',                        url: 'https://aesia.digital.gob.es/es/guias' },
