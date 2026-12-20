@@ -101,7 +101,7 @@
     /* ── Main ── */
     main {
       flex: 1;
-      max-width: 1120px;
+      max-width: 1200px;
       margin: 0 auto;
       padding: 1.5rem 1.5rem;
       width: 100%;
@@ -120,8 +120,8 @@
     /* ── Grid de tarjetas ── */
     .cards-grid {
       display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 1.75rem;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 1.25rem;
     }
 
     /* ── Tarjeta ── */
@@ -142,7 +142,7 @@
 
     /* Área imagen */
     .card-image {
-      height: 196px;
+      aspect-ratio: 400 / 196;
       overflow: hidden;
       display: block;
       flex-shrink: 0;
@@ -156,7 +156,7 @@
 
     /* Cuerpo */
     .card-body {
-      padding: 0.75rem 1.5rem 0.5rem;
+      padding: 0.75rem 1.25rem 0.5rem;
       flex: 1;
       display: flex;
       flex-direction: column;
@@ -191,7 +191,7 @@
 
     /* Botón CTA */
     .card-footer {
-      padding: 1.2rem 1.5rem 1.5rem;
+      padding: 1.2rem 1.25rem 1.25rem;
     }
 
     .card-btn {
@@ -232,6 +232,9 @@
     .card-utils .card-tag { background: #fdebd0; color: #9a5915; }
     .card-utils .card-btn { background: var(--naranja); color: white; }
 
+    .card-proy .card-tag { background: #d1f2eb; color: #0e6655; }
+    .card-proy .card-btn { background: #117a65; color: white; }
+
     /* ── Footer ── */
     footer {
       text-align: center;
@@ -252,15 +255,17 @@
     footer a:hover { color: var(--azul); text-decoration: underline; }
 
     /* ── Responsive ── */
-    @media (max-width: 900px) {
-      .cards-grid { grid-template-columns: 1fr 1fr; }
+    /* 4 columnas en escritorio · 2×2 en tablet · 1 en móvil */
+    @media (max-width: 999px) {
+      main { max-width: 760px; }
+      .cards-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem; }
     }
 
     @media (max-width: 560px) {
       .hero { padding: 2.75rem 1.25rem 2.5rem; }
       .hero h1 { font-size: 1.5rem; }
-      .cards-grid { grid-template-columns: 1fr; }
-      main { padding: 2rem 1rem; }
+      .cards-grid { grid-template-columns: minmax(0, 1fr); }
+      main { max-width: 440px; padding: 2rem 1rem; }
     }
   </style>
 </head>
@@ -337,6 +342,54 @@
         <div class="card-footer">
           <a href="CV_EMB/curriculum_vitae.html" class="card-btn">
             Ver CV &nbsp;<span class="arrow">→</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- ── Tarjeta Mis proyectos ── -->
+      <div class="card card-proy">
+        <div class="card-image">
+          <svg viewBox="0 0 400 196" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="g-proy" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#0b5345"/>
+                <stop offset="100%" stop-color="#16a085"/>
+              </linearGradient>
+            </defs>
+            <rect width="400" height="196" fill="url(#g-proy)"/>
+            <circle cx="355" cy="15"  r="80" fill="rgba(255,255,255,0.04)"/>
+            <circle cx="40"  cy="185" r="70" fill="rgba(255,255,255,0.04)"/>
+            <!-- Ventana trasera -->
+            <rect x="92" y="22" width="190" height="112" rx="8" fill="white" opacity="0.28"/>
+            <!-- Ventana principal -->
+            <rect x="112" y="40" width="190" height="120" rx="8" fill="white" opacity="0.96"/>
+            <circle cx="125" cy="52" r="3.5" fill="#e74c3c"/>
+            <circle cx="136" cy="52" r="3.5" fill="#f39c12"/>
+            <circle cx="147" cy="52" r="3.5" fill="#27ae60"/>
+            <rect x="160" y="48" width="126" height="8" rx="4" fill="#eaf2f8"/>
+            <rect x="112" y="63" width="190" height="1.5" fill="#dce1e8"/>
+            <!-- Mosaico de aplicaciones -->
+            <rect x="126" y="76"  width="48" height="32" rx="6" fill="#16a085" opacity="0.85"/>
+            <rect x="183" y="76"  width="48" height="32" rx="6" fill="#2980b9" opacity="0.8"/>
+            <rect x="240" y="76"  width="48" height="32" rx="6" fill="#7d3c98" opacity="0.75"/>
+            <rect x="126" y="117" width="48" height="32" rx="6" fill="#e67e22" opacity="0.8"/>
+            <rect x="183" y="117" width="48" height="32" rx="6" fill="#16a085" opacity="0.35"/>
+            <rect x="240" y="117" width="48" height="32" rx="6" fill="none" stroke="#16a085" stroke-width="2" stroke-dasharray="5 4"/>
+            <path d="M264,126 L264,140 M257,133 L271,133" stroke="#16a085" stroke-width="2.5" stroke-linecap="round"/>
+            <!-- Label bottom -->
+            <text x="200" y="182" text-anchor="middle" font-size="10.5" font-weight="700"
+                  font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif"
+                  fill="rgba(255,255,255,0.45)" letter-spacing="0.14em">PROYECTOS PROPIOS</text>
+          </svg>
+        </div>
+        <div class="card-body">
+          <span class="card-tag">Desarrollo</span>
+          <h2 class="card-title">Mis proyectos</h2>
+          <p class="card-desc">Aplicaciones, webs y herramientas digitales desarrolladas como proyectos propios en el ámbito de la salud.</p>
+        </div>
+        <div class="card-footer">
+          <a href="https://embai33.github.io/mis-proyectos/" class="card-btn" target="_blank" rel="noopener">
+            Ver proyectos &nbsp;<span class="arrow">→</span>
           </a>
         </div>
       </div>
