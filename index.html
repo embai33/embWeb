@@ -40,8 +40,11 @@
     .hero {
       background: linear-gradient(135deg, #154360 0%, #1a5276 50%, #2471a3 100%);
       color: white;
-      text-align: center;
-      padding: 2rem 2rem 3.5rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 1.1rem;
+      padding: 1rem 1.5rem 2rem;
       position: relative;
       overflow: hidden;
     }
@@ -57,14 +60,20 @@
     }
 
     .hero-avatar {
-      width: 84px;
-      height: 84px;
+      width: 64px;
+      height: 64px;
+      flex-shrink: 0;
       border-radius: 50%;
       border: 2.5px solid rgba(255,255,255,0.4);
-      margin: 0 auto 1.25rem;
       position: relative;
       z-index: 1;
       overflow: hidden;
+    }
+
+    .hero-text {
+      position: relative;
+      z-index: 1;
+      text-align: left;
     }
 
     .hero-avatar img {
@@ -75,7 +84,8 @@
     }
 
     .hero h1 {
-      font-size: 2rem;
+      font-size: 1.7rem;
+      line-height: 1.2;
       font-weight: 700;
       letter-spacing: -0.02em;
       position: relative;
@@ -83,7 +93,7 @@
     }
 
     .hero p {
-      margin-top: 0.5rem;
+      margin-top: 0.15rem;
       font-size: 0.95rem;
       opacity: 0.72;
       position: relative;
@@ -94,7 +104,7 @@
     .hero-divider {
       position: absolute;
       bottom: 0; left: 0;
-      width: 100%; height: 32px;
+      width: 100%; height: 20px;
       z-index: 2;
     }
 
@@ -262,8 +272,10 @@
     }
 
     @media (max-width: 560px) {
-      .hero { padding: 2.75rem 1.25rem 2.5rem; }
-      .hero h1 { font-size: 1.5rem; }
+      .hero { padding: 0.9rem 1rem 1.8rem; gap: 0.85rem; }
+      .hero-avatar { width: 52px; height: 52px; }
+      .hero h1 { font-size: 1.3rem; }
+      .hero p { font-size: 0.85rem; }
       .cards-grid { grid-template-columns: minmax(0, 1fr); }
       main { max-width: 440px; padding: 2rem 1rem; }
     }
@@ -276,8 +288,10 @@
     <div class="hero-avatar">
       <img src="EMB_Dibujo_Peq.png" alt="Emilio Monte Boquet">
     </div>
-    <h1>Emilio Monte Boquet</h1>
-    <p>Web personal</p>
+    <div class="hero-text">
+      <h1>Emilio Monte Boquet</h1>
+      <p>Web personal</p>
+    </div>
     <svg class="hero-divider" viewBox="0 0 1440 32" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
       <path d="M0,32 L0,16 Q360,0 720,16 Q1080,32 1440,16 L1440,32 Z" fill="#f4f6f9"/>
     </svg>
